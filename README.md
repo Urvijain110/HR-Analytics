@@ -84,7 +84,7 @@ slicer selections.
 HR-Analytics/
 │
 ├── Dashboard.pbix
-├── Dataset/                 # Add the source dataset here, if shareable
+├── Dataset/                
 ├── Images/
 │   └── hr-analytics-dashboard.png
 └── README.md
